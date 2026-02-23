@@ -1,0 +1,11 @@
+---
+
+services:
+  nginx:
+    image: nginx:1.19.10
+    volumes:
+      - ./:/usr/share/nginx/html/cwd
+      - ./nginx-logs:/var/log/nginx:rw
+      - ./99-listen-to-8080.sh:/docker-entrypoint.d/99-listen-to-8080.sh
+    ports:
+      - 8080:8080
