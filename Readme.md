@@ -8,7 +8,7 @@ This repository contains my submission for the
  .
  +- Readme.md              # this file
  +- docker-compose.yml     # Compose file for Docker
- +- itailinfo.sh           # Bash script
+ +- monitor-nginx.sh       # Bash script
  +- nginx-logs/
     +- .gitkeep
  +- 99-listen-to-8080.sh   # nginx initialization script
